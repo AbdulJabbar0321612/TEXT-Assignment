@@ -1,0 +1,14 @@
+body{
+    font-family:  "Roboto", sans-serif;
+    margin:  20px;
+    margin-top: 0;
+
+}p{
+   font-family:  "Lobster Two", sans-serif;
+    font-optical-sizing: auto;
+}.text{
+    color: hsl(205, 100%, 50%);
+}h1,h2,h3{
+    color: rgb(50, 119, 187);
+    background-color: whitesmoke;
+}
